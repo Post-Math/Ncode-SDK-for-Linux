@@ -1,0 +1,32 @@
+# Build artifacts
+*.exe
+*.dll
+bin/
+obj/
+
+# Local secrets / configuration
+.env
+*.local
+config.local.json
+
+# Generated PDFs / temp output
+generated/
+out/
+*.tmp.pdf
+
+# Editor / OS
+.idea/
+.vscode/
+.DS_Store
+
+# C# build output
+tools/ncode-cli/bin/
+tools/ncode-cli/obj/
+
+# Go test caches
+*.test
+*.out
+coverage.txt
+
+# go-fitz / cgo build temp
+*.dwarf

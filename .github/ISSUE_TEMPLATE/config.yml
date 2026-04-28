@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/Post-Math/Ncode-SDK-for-Linux/security/advisories/new
+    about: Report a security issue privately. Do NOT open a public issue.
+  - name: NeoLAB SDK / Anoto licensing
+    url: https://www.neosmartpen.com/
+    about: Questions about NeoLAB-issued credentials, NeoLABNcodeSDK.dll, or the Anoto pattern algorithm itself belong with NeoLAB Convergence directly — they are not in scope for this repository.
